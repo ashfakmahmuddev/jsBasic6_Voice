@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.domQ{
+  width: 1320px;
+  margin: 0 auto;
+}
+.inputData{
+  width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+h1{
+  padding-top: 50px;
+}
+input{
+  padding: 15px 20px;
+  border: 2px solid teal;
+  outline: none;
+  border-radius: 15px;
+  /* width: 100%; */
+  margin-top: 30px;
+}
+button{
+  margin-left: 10px;
+  padding: 15px 40px;
+  border: none;
+  outline: none;
+  background-color: tomato;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 15px;
+}
